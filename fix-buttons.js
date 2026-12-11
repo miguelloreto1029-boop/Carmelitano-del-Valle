@@ -2,8 +2,20 @@
   'use strict';
 
   function text(el) {
-    return (el.textContent || '').replace(/\s+/g, ' ').trim();
-  }
+      return (el.textContent || '').replace(/\s+/g, ' ').trim();
+    }
+
+    // Compatibility: make every "Inicio" link go to the new home file, even
+    // on HTML files that still have the old relative link.
+    function fixInicioLinks() {
+      document.querySelectorAll('a').forEach(function (a) {
+        if (text(a) === 'Inicio') {
+          a.setAttribute('href', 'inicio.html');
+          a.removeAttribute('aria-current');
+        }
+      });
+    }
+    fixInicioLinks();
 
   function setStatus(form, message) {
     let status = form.querySelector('.form-status');
@@ -75,102 +87,6 @@
       });
     }
   });
-
-  // Snow toggle with a lightweight canvas animation.
-  const snowButton = document.querySelector('.snow-toggle');
-  const snowCanvas = document.querySelector('.snow-canvas');
-  if (snowButton && snowCanvas) {
-    const KEY = 'colegio-nieve';
-    const ctx = snowCanvas.getContext('2d');
-    let flakes = [];
-    let raf = null;
-    let running = false;
-    let last = 0;
-
-    function resizeSnow() {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      snowCanvas.width = Math.floor(window.innerWidth * dpr);
-      snowCanvas.height = Math.floor(window.innerHeight * dpr);
-      snowCanvas.style.width = '100vw';
-      snowCanvas.style.height = '100dvh';
-      if (ctx) ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-
-    function buildFlakes() {
-      const count = Math.max(35, Math.min(160, Math.floor(window.innerWidth / 9)));
-      flakes = Array.from({ length: count }, function () {
-        return {
-          x: Math.random() * window.innerWidth,
-          y: Math.random() * window.innerHeight,
-          r: Math.random() * 1.8 + 0.6,
-          speed: Math.random() * 0.7 + 0.25,
-          drift: Math.random() * 0.8 - 0.4,
-          opacity: Math.random() * 0.55 + 0.25
-        };
-      });
-    }
-
-    function snowFrame(timestamp) {
-      if (!running) return;
-      const dt = Math.min(timestamp - last, 60) / 16.67;
-      last = timestamp;
-      if (!ctx) return;
-      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-      for (let i = 0; i < flakes.length; i++) {
-        const f = flakes[i];
-        f.y += f.speed * dt;
-        f.x += f.drift * dt;
-        if (f.y > window.innerHeight + 10) {
-          f.y = -10;
-          f.x = Math.random() * window.innerWidth;
-        }
-        if (f.x < -10) f.x = window.innerWidth + 10;
-        if (f.x > window.innerWidth + 10) f.x = -10;
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(255,255,255,' + f.opacity + ')';
-        ctx.fill();
-      }
-      raf = requestAnimationFrame(snowFrame);
-    }
-
-    function setSnow(on) {
-      snowButton.setAttribute('aria-pressed', on ? 'true' : 'false');
-      snowButton.setAttribute(
-        'aria-label',
-        on ? 'Nieve: activada. Activar o desactivar la nieve.' : 'Nieve: desactivada. Activar o desactivar la nieve.'
-      );
-      const span = snowButton.querySelector('span');
-      if (span) span.textContent = 'Nieve: ' + (on ? 'activada' : 'desactivada');
-      try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch (err) { /* ignore */ }
-
-      if (on) {
-        if (!flakes.length) buildFlakes();
-        resizeSnow();
-        running = true;
-        last = performance.now();
-        if (!raf) raf = requestAnimationFrame(snowFrame);
-      } else {
-        running = false;
-        if (raf) cancelAnimationFrame(raf);
-        raf = null;
-        if (ctx) ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-      }
-    }
-
-    let initial = false;
-    try { initial = localStorage.getItem(KEY) === 'on'; } catch (err) { /* ignore */ }
-    setSnow(initial);
-
-    snowButton.addEventListener('click', function (event) {
-      event.preventDefault();
-      setSnow(snowButton.getAttribute('aria-pressed') !== 'true');
-    });
-
-    window.addEventListener('resize', function () {
-      if (running) resizeSnow();
-    });
-  }
 
   // Mobile menu: toggle the navigation and the header state.
   const menuButton = document.querySelector('.menu-toggle');

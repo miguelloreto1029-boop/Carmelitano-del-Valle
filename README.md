@@ -6,9 +6,16 @@ subcarpetas, para subirlos de una sola vez a GitHub.
 
 ## Correcciones de botones
 
-- `fix-buttons.js` hace funcionar el menú móvil, el botón de nieve, los
-  formularios (con mensaje de confirmación) y la galería (vista previa con
-  anterior/siguiente y cerrar).
+- `fix-buttons.js` hace funcionar el menú móvil, los formularios (con mensaje
+  de confirmación) y la galería (vista previa con anterior/siguiente y cierre).
+- La nieve va incorporada dentro de cada HTML, para que funcione incluso si
+  no se carga `fix-buttons.js`; por eso no debes dejar la versión antigua de
+  `fix-buttons.js` con su propio manejador de nieve, o el botón alternará
+  dos veces.
+- `inicio.html` es la versión amigable del inicio. El botón “Inicio” de la
+  barra apunta a `inicio.html` en todas las páginas.
+- `fix-buttons.js` también corrige en calado los enlaces “Inicio” de HTML
+  antiguos a `inicio.html`, por si quedan versiones viejas publicadas.
 - Los enlaces de navegación, el logo, “Volver al inicio” y los botones que
   indican ir al inicio funcionan con las rutas relativas de esta versión plana.
 

@@ -16,16 +16,20 @@ Páginas:
   contacto.html
   creditos-imagenes.html
 
-También están styles.css, fix-buttons.js, los archivos .js, las imágenes, el
-vídeo de aurora, 404.html, README.md y .nojekyll.
+También están styles.css, fix-buttons.js, inicio.html, los archivos .js, las
+imágenes, el vídeo de aurora, 404.html, README.md y .nojekyll.
 
 Correcciones incluidas:
 - Menú móvil funcional.
-- Botón de nieve: activa/desactiva la nieve y recuerda la preferencia.
+- Botón de nieve: activa/desactiva la nieve y recuerda la preferencia. La
+  lógica de nieve está dentro de cada HTML; reemplaza también la versión
+  antigua de fix-buttons.js para que no se activen dos manipuladores.
 - Formularios: muestran confirmación al enviar (no necesitan backend para la
   respuesta visual).
 - Galería: botones abren vista previa con anterior/siguiente y cierre.
-- Enlaces de inicio y navegación funcionan con rutas relativas.
+- Enlaces de inicio y navegación funcionan con rutas relativas; “Inicio”
+  apunta a inicio.html. El script también corrige encalado los enlaces “Inicio”
+  de HTML antiguos al cargar.
 
 Cómo publicarlo:
 1. Sube el contenido de esta carpeta a la raíz de un repositorio público de
