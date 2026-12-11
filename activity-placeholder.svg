@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+  <title id="t">Recurso para actividades</title><desc id="d">Calendario abstracto con un bloque de fecha y un marcador, para ilustrar actividades y eventos.</desc>
+  <rect width="1200" height="800" fill="#f4eee2"/>
+  <circle cx="960" cy="220" r="170" fill="#d8b884" opacity=".3"/>
+  <rect x="280" y="210" width="640" height="440" rx="36" fill="#12313f"/>
+  <rect x="280" y="210" width="640" height="120" rx="36" fill="#1b4356"/>
+  <rect x="330" y="180" width="120" height="90" rx="18" fill="#f4eee2"/>
+  <rect x="750" y="180" width="120" height="90" rx="18" fill="#f4eee2"/>
+  <g fill="#e9dfcd">
+    <rect x="340" y="390" width="140" height="110" rx="18" fill="#b98b52"/>
+    <text x="410" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="84" font-weight="700" fill="#fff9ee">08</text>
+    <rect x="520" y="390" width="140" height="110" rx="18" fill="#e9dfcd"/>
+    <rect x="700" y="390" width="140" height="110" rx="18" fill="#e9dfcd"/>
+  </g>
+  <g fill="#d8bd92">
+    <circle cx="390" cy="370" r="10"/><circle cx="450" cy="370" r="10"/><circle cx="510" cy="370" r="10"/>
+    <circle cx="580" cy="370" r="10"/><circle cx="640" cy="370" r="10"/><circle cx="700" cy="370" r="10"/>
+    <circle cx="390" cy="540" r="10"/><circle cx="450" cy="540" r="10"/><circle cx="510" cy="540" r="10"/>
+  </g>
+  <rect x="42" y="42" width="1116" height="716" rx="24" fill="none" stroke="#b8976b" stroke-width="4" opacity=".45"/>
+</svg>

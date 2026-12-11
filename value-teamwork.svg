@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t d">
+  <title id="t">Trabajo en equipo</title>
+  <desc id="d">Tres círculos entrelazados con un nodo central, simbolizando trabajo en equipo.</desc>
+  <rect width="400" height="400" fill="#f4eee2"/>
+  <circle cx="200" cy="205" r="142" fill="#e9dfcd"/>
+  <g fill="none" stroke="#12313f" stroke-width="12">
+    <circle cx="145" cy="170" r="58"/>
+    <circle cx="255" cy="170" r="58"/>
+    <circle cx="200" cy="255" r="58"/>
+  </g>
+  <circle cx="200" cy="205" r="34" fill="#b98b52"/>
+  <path d="M145 170h110M200 122v166" stroke="#b98b52" stroke-width="8" opacity=".7"/>
+</svg>

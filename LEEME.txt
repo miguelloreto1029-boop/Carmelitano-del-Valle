@@ -1,0 +1,45 @@
+Colegio Carmelitano del Valle
+Versión plana para GitHub Pages
+================================
+
+Esta carpeta tiene todos los archivos del sitio en la raíz, sin subcarpetas,
+para subirlos de una sola vez a GitHub.
+
+Páginas:
+  index.html
+  historia.html
+  mision-vision-valores.html
+  noticias.html
+  actividades.html
+  galeria.html
+  buscar.html
+  contacto.html
+  creditos-imagenes.html
+
+También están styles.css, los archivos .js, las imágenes, el vídeo de aurora,
+404.html, README.md y .nojekyll.
+
+Cómo publicarlo:
+1. Sube el contenido de esta carpeta a la raíz de un repositorio público de
+   GitHub. No lo subas como una subcarpeta si quieres la página en la raíz.
+2. Settings > Pages.
+3. Source: Deploy from a branch.
+4. Branch: main (o la rama que uses) y folder: / (root). Guarda.
+5. Abre la URL que GitHub asigne.
+
+Los enlaces usan rutas relativas, así que también funciona desde una
+subcarpeta de GitHub Pages (por ejemplo, usuario.github.io/repositorio/).
+
+Limitaciones:
+- GitHub Pages solo sirve archivos estáticos.
+- No incluye panel administrativo, base de datos ni APIs.
+- Los formularios muestran la interfaz pero no envían datos.
+- La búsqueda dinámica necesita backend.
+- Noticias y actividades están vacías si no hay publicaciones en la base de
+  datos institucional.
+- La galería usa fotografías ilustrativas.
+
+Para la aplicación completa con administración y formularios funcionales se
+necesita el proyecto Next.js en un host con servidor y base de datos.
+
+No subas .env.local, data/, .next/, node_modules/ ni credenciales.

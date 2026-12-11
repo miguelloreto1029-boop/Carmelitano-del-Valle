@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t d">
+  <title id="t">Solidaridad</title>
+  <desc id="d">Tres círculos conectados que comparten un anillo, simbolizando solidaridad.</desc>
+  <rect width="400" height="400" fill="#f4eee2"/>
+  <circle cx="200" cy="205" r="142" fill="#e9dfcd"/>
+  <g fill="none" stroke="#12313f" stroke-width="12">
+    <circle cx="145" cy="235" r="52"/>
+    <circle cx="255" cy="235" r="52"/>
+    <circle cx="200" cy="160" r="52"/>
+  </g>
+  <g fill="#b98b52" opacity=".9">
+    <circle cx="145" cy="235" r="20"/>
+    <circle cx="255" cy="235" r="20"/>
+    <circle cx="200" cy="160" r="20"/>
+  </g>
+  <path d="M120 292c25 20 58 30 95 30s70-10 95-30" fill="none" stroke="#12313f" stroke-width="10" stroke-linecap="round"/>
+</svg>
