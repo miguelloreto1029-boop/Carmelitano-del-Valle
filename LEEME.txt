@@ -28,8 +28,8 @@ Correcciones incluidas:
   respuesta visual).
 - Galería: botones abren vista previa con anterior/siguiente y cierre.
 - Enlaces de inicio y navegación funcionan con rutas relativas; “Inicio”
-  apunta a inicio.html. El script también corrige encalado los enlaces “Inicio”
-  de HTML antiguos al cargar.
+  apunta a inicio.html y el logo también. El script corrige en calado esos
+  enlaces de HTML antiguos al cargar.
 
 Cómo publicarlo:
 1. Sube el contenido de esta carpeta a la raíz de un repositorio público de

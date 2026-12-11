@@ -14,8 +14,8 @@ subcarpetas, para subirlos de una sola vez a GitHub.
   dos veces.
 - `inicio.html` es la versión amigable del inicio. El botón “Inicio” de la
   barra apunta a `inicio.html` en todas las páginas.
-- `fix-buttons.js` también corrige en calado los enlaces “Inicio” de HTML
-  antiguos a `inicio.html`, por si quedan versiones viejas publicadas.
+- `fix-buttons.js` también corrige en calado los enlaces “Inicio” y el logo
+  de HTML antiguos a `inicio.html`, por si quedan versiones viejas publicadas.
 - Los enlaces de navegación, el logo, “Volver al inicio” y los botones que
   indican ir al inicio funcionan con las rutas relativas de esta versión plana.
 

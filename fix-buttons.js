@@ -14,6 +14,11 @@
           a.removeAttribute('aria-current');
         }
       });
+      // The logo must always be a home link, even on HTML files that still
+      // have the old relative link to the current page.
+      document.querySelectorAll('a.brand').forEach(function (a) {
+        a.setAttribute('href', 'inicio.html');
+      });
     }
     fixInicioLinks();
 

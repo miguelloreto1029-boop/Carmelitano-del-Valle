@@ -6,8 +6,9 @@ NUEVO (no existía en la versión anterior):
 
 ACTUALIZADO (reemplaza la versión anterior si ya la subiste):
 - fix-buttons.js — ahora no incluye el manejador de nieve (la nieve va
-  incorporada dentro de cada HTML para que no se activen dos veces) y también
-  corrige encalado los enlaces “Inicio” a `inicio.html` al cargar.
+  incorporada dentro de cada HTML para que no se activen dos veces), corrige
+  encalado los enlaces “Inicio” y el logo a `inicio.html`, y así no queda
+  atascado en la página actual si se sube un HTML antiguo.
 
 ACTUALIZADOS (reemplaza estos archivos si ya subiste la versión anterior):
 - index.html
