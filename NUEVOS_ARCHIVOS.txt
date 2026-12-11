@@ -1,0 +1,27 @@
+Nuevos y archivos actualizados que debes subir
+=============================================
+
+NUEVO (no existía en la versión anterior):
+- fix-buttons.js
+
+ACTUALIZADOS (reemplaza estos archivos si ya subiste la versión anterior):
+- index.html
+- historia.html
+- mision-vision-valores.html
+- noticias.html
+- actividades.html
+- galeria.html
+- buscar.html
+- contacto.html
+- creditos-imagenes.html
+- 404.html
+
+DOCUMENTACIÓN ACTUALIZADA O NUEVA:
+- README.md
+- LEEME.txt
+- NUEVOS_ARCHIVOS.txt
+
+No cambian los archivos de assets, pero si prefieres subir todo de una vez:
+sube el contenido completo de esta carpeta a la raíz del repositorio.
+
+Nota: no subas .env.local, data/, .next/, node_modules/ ni credenciales.

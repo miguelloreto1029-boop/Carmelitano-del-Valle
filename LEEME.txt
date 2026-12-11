@@ -16,8 +16,16 @@ Páginas:
   contacto.html
   creditos-imagenes.html
 
-También están styles.css, los archivos .js, las imágenes, el vídeo de aurora,
-404.html, README.md y .nojekyll.
+También están styles.css, fix-buttons.js, los archivos .js, las imágenes, el
+vídeo de aurora, 404.html, README.md y .nojekyll.
+
+Correcciones incluidas:
+- Menú móvil funcional.
+- Botón de nieve: activa/desactiva la nieve y recuerda la preferencia.
+- Formularios: muestran confirmación al enviar (no necesitan backend para la
+  respuesta visual).
+- Galería: botones abren vista previa con anterior/siguiente y cierre.
+- Enlaces de inicio y navegación funcionan con rutas relativas.
 
 Cómo publicarlo:
 1. Sube el contenido de esta carpeta a la raíz de un repositorio público de
@@ -33,7 +41,7 @@ subcarpeta de GitHub Pages (por ejemplo, usuario.github.io/repositorio/).
 Limitaciones:
 - GitHub Pages solo sirve archivos estáticos.
 - No incluye panel administrativo, base de datos ni APIs.
-- Los formularios muestran la interfaz pero no envían datos.
+- Los formularios muestran confirmación pero no envían datos a un backend.
 - La búsqueda dinámica necesita backend.
 - Noticias y actividades están vacías si no hay publicaciones en la base de
   datos institucional.
